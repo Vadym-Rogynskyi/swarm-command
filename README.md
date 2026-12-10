@@ -1,2 +1,1 @@
-# swarm-command
-Swarm Command — Real-time 3D visualization and control of autonomous robotic swarm intelligence.
+# Swarm Command\n\nReal-time 3D visualization of autonomous robotic swarm intelligence.\n\nEmergent flocking behavior driven by simple local rules. Click to redirect the swarm.\n\n**Tech:** Three.js · Agent-based simulation\n\nVadym Rogynskyi · 2026
